@@ -1,0 +1,30 @@
+package es.educastur;
+
+public class NIF extends Documentacion {
+    
+    private String numero;
+    private char letraFinal;
+
+    public NIF (String numero, char letraFinal){
+
+        this.numero = numero;
+        this.letraFinal = letraFinal;
+    }
+
+    
+    @Override 
+    
+    public boolean validar() {
+    	return numero.length()==8 &&
+    			Character.isLetter(letraFinal);
+    }
+    
+    public void mostrar() {
+    	System.out.println("NIF: " + numero + "-" + letraFinal);
+    }
+
+    @Override
+    public String toString() {
+        return "NIF{" + "numero=" + numero + ", letraFinal=" + letraFinal + '}';
+    }
+}
